@@ -1,0 +1,36 @@
+[
+  {
+    "id": "44zAUir2_iU",
+    "title": "Starfighter: New Lightsaber?! KaPod!",
+    "published": "2026-12-11T22:09:22+00:00",
+    "description": "We think there's a new type of lightsaber in the Starfighter trailer! #starwars #lightsaber #starfighter",
+    "segment": null
+  },
+  {
+    "id": "jvR_1gh2474",
+    "title": "Predalienator: Episode 1: 80s Sci Fi",
+    "published": "2026-12-09T21:05:57+00:00",
+    "description": "Adam and Cam try to guess which roles these actors played in franchises that have entries in 80s sci-fi!",
+    "segment": {
+      "id": "predalienator",
+      "name": "Predalienator"
+    }
+  },
+  {
+    "id": "wjBjmIVRvNA",
+    "title": "KaPod! Doomsday",
+    "published": "2026-12-08T22:44:16+00:00",
+    "description": "The guys react to and discuss the Avengers: Doomsday final trailer (that's not final at all).",
+    "segment": null
+  },
+  {
+    "id": "FodoZx7Rpf0",
+    "title": "KaPod! Force, Fantastic, or Fear: Actor Mashup",
+    "published": "2026-12-08T03:34:05+00:00",
+    "description": "Cam and Adam play FFF and try to ID actors that appear in Star Wars, Stephen King, or comic book movies.",
+    "segment": {
+      "id": "fff",
+      "name": "Force, Fantastic, or Fear"
+    }
+  }
+]
